@@ -15,9 +15,9 @@ A responsive landing page for Clipboard, built as a Frontend Mentor challenge.
 ![Clipboard Landing Page Screenshot](./images/Sc.png)
 
 ### Links
-- **Live Demo**: [View Live Site](https://your-live-site-url.com)
-- **Frontend Mentor**: [Challenge](https://www.frontendmentor.io/challenges/clipboard-landing-page-5cc9bccd6c4c91111378ecb9)
-- **Repository**: [GitHub](https://github.com/yourusername/clipboard-landing-page)
+- **Live Demo**: [View Live Site](https://sana-zen.github.io/Clipboard-landing-page/)
+- **Frontend Mentor**: [Challenge](https://www.frontendmentor.io/solutions/clipboard-landing-page-solution-AvwukTfLH6)
+- **Repository**: [GitHub](https://github.com/Sana-zen/Clipboard-landing-page)
 
 ## My Process
 
