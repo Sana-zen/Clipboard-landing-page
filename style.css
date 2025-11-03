@@ -1,0 +1,394 @@
+/* === CSS Reset === */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  font-family: "Bai Jamjuree", sans-serif;
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+/* === CSS Variables === */
+:root {
+  /* Primary Colors */
+  --Green-500: hsl(171, 66%, 44%);
+  --Blue-100: hsl(233, 100%, 69%);
+
+  /* Neutral Colors */
+  --Gray-700: hsl(210, 10%, 33%);
+  --Gray-500: rgb(159, 171, 178);
+  --Gray-500-op: rgba(159, 171, 178, 0.1); 
+  --White: hsl(0, 0%, 100%);
+
+  /* Font sizes */
+  --fs-xs: 0.75rem; /* 12px */
+  --fs-sm: 0.875rem; /* 14px */
+  --fs-base: 1rem; /* 16px */
+  --fs-md: 1.125rem; /* 18px */
+  --fs-lg: 1.25rem; /* 20px */
+  --fs-xl: 1.5rem; /* 24px */
+  --fs-2xl: 2rem; /* 32px */
+  --fs-3xl: 2.5rem; /* 40px */
+  --fs-4xl: 3rem; /* 48px */
+}
+
+body {
+  width: 100%;
+  background-image: url(./images/bg-header-desktop.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  max-width: 80%;
+}
+
+/* Hero section styling */
+.hero {
+  max-width: 60%;
+  margin-block: 6rem;
+  display: grid;
+  place-content: center;
+}
+
+.hero__logo-container {
+  margin: 0 auto;
+}
+
+.hero__title,
+.snippet__title,
+.clipboard__title,
+.workflow__title,
+.clipboard-availability__title {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: var(--fs-3xl);
+  color: var(--Gray-700);
+}
+
+.hero__description,
+.snippet__description,
+.clipboard__description,
+.workflow__description,
+.workflow__content-description,
+.clipboard-availability__description {
+  font-size: var(--fs-md);
+  max-width: 55ch;
+  text-align: center;
+  color: var(--Gray-500);
+  margin-block: 1rem;
+}
+
+.hero__btn-group,
+.clipboard-availability__btn-group {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hero__btn,
+.clipboard-availability__btn {
+  padding: 1rem 2.5rem;
+  border-radius: 5rem;
+  font-size: var(--fs-base);
+  color: var(--White);
+  font-weight: 600;
+  border-bottom: 4px solid hsla(0, 0%, 0%, 0.1);
+  transition: transform 0.3s ease-in;
+}
+
+.hero__btn--ios,
+.clipboard-availability__btn--ios {
+  background-color: var(--Green-500);
+}
+
+.hero__btn--mac,
+.clipboard-availability__btn--mac {
+  background-color: var(--Blue-100);
+}
+
+.hero__btn:hover,
+.clipboard-availability__btn:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.hero__btn--ios:hover,
+.clipboard-availability__btn--ios:hover {
+  box-shadow: 0 2px 8px var(--Green-500);
+}
+
+.hero__btn--mac:hover,
+.clipboard-availability__btn--mac:hover {
+  box-shadow: 0 2px 8px var(--Blue-100);
+}
+
+/* Track section styling */
+
+.snippet {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.snippet__title,
+.clipboard__title,
+.workflow__title,
+.clipboard-availability__title {
+  font-size: var(--fs-2xl);
+}
+
+.snippet__description {
+  margin-block: 1rem;
+}
+
+.snippet__content {
+  display: flex;
+  margin-block: 5rem;
+  gap: 5rem;
+}
+
+.snippet__img {
+  margin-left: -25rem;
+}
+
+.snippet__details {
+  margin: auto;
+  max-width: 37ch;
+}
+
+.snippet__detail {
+  margin-bottom: 4rem;
+}
+
+.snippet__detail:first-child {
+  margin-top: 3rem;
+}
+
+.snippet__detail-title,
+.workflow__content-title {
+  font-size: var(--fs-xl);
+  color: var(--Gray-700);
+}
+
+.snippet__detail-description {
+  font-size: var(--fs-md);
+  color: var(--Gray-500);
+  margin-top: 1rem;
+}
+
+/* Access section styling  */
+
+.clipboard,
+.workflow {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.clipboard__img {
+  margin-top: 6rem;
+}
+
+/* Workflow section Styling  */
+
+.workflow__content {
+  display: flex;
+  gap: 2rem;
+  margin-block: 4rem;
+}
+
+.workflow__content-logo {
+  margin: 0 auto 3rem auto;
+
+}
+
+.workflow__content-title,
+.workflow__content-description {
+  text-align: center;
+}
+
+.workflow__brand-logos {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  margin-block: 3rem;
+  gap: 1rem;
+}
+
+.logo {
+  width: 10rem;
+}
+
+/* footer styling  */
+
+.footer {
+  margin-top: 6rem;
+  background-color: var(--Gray-500-op);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2rem 6rem;
+}
+
+.footer__logo {
+  width: 50px;
+}
+
+.footer__links-container {
+  display: flex;
+  gap: 5rem;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer__link {
+  font-size: var(--fs-base);
+  font-weight: 500;
+  color: var(--Gray-700);
+
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.footer__link:hover {
+  color: var(--Green-500);
+}
+
+.footer__link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  height: 1px;
+  width: 0;
+  background: currentColor;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+.footer__link:hover::after {
+  width: 100%;
+  transition: 0.4s ease;
+}
+
+.footer__logos-container {
+  display: flex;
+  gap: 2rem;
+}
+
+@media (max-width: 48em) {
+
+  body {
+    background-image: url(./images/bg-header-mobile.png);
+  }
+
+  .hero {
+    max-width: 80%;
+  }
+
+  .hero__btn-group,
+  .clipboard-availability__btn-group {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .hero__btn,
+  .clipboard-availability__btn {
+    width: 100%;
+  }
+
+  .snippet__content {
+    flex-direction: column;
+    gap: 2rem;
+    margin: 5rem auto;
+  }
+
+  .snippet__img {
+    margin-block: 3rem;
+    margin-left: 0;
+  }
+
+  .snippet__detail {
+    text-align: center;
+  }
+
+  .workflow__content {
+    flex-direction: column;
+  }
+
+  .workflow__brand-logos {
+    flex-direction: column;
+    gap: 2rem;
+
+  }
+
+   .lo
+
+  .footer {
+    flex-direction: column;
+  }
+
+  .footer__logo {
+  margin-bottom: 2rem;
+  }
+
+  .footer__links-container {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .footer__logos-container {
+    margin-top: 2rem;
+  }
+}
+

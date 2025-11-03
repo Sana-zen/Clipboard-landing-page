@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <!-- Font link  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS external link  -->
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Clipboard landing page</title>
+  </head>
+
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div class="hero__logo-container">
+          <img
+            src="./images/logo.svg"
+            alt="Clipboard logo in a circle"
+            class="hero__logo"
+          />
+        </div>
+
+        <h1 class="hero__title" id="title">A history of everything you copy</h1>
+
+        <p class="hero__description">
+          Clipboard allows you to track and organize everything you copy.
+          Instantly access your clipboard on all your devices.
+        </p>
+
+        <div class="hero__btn-group">
+          <button type="button" class="hero__btn hero__btn--ios">
+            Download for iOS
+          </button>
+          <button type="button" class="hero__btn hero__btn--mac">
+            Download for Mac
+          </button>
+        </div>
+      </section>
+
+      <section class="snippet" aria-labelledby="title">
+        <h2 class="snippet__title" id="title">Keep track of your snippets</h2>
+        <p class="snippet__description">
+          Clipboard instantly stores any item you copy in the cloud, meaning you
+          can access your snippets immediately on all your devices. Our Mac and
+          iOS apps will help you organize everything.
+        </p>
+
+        <div class="snippet__content">
+          <img
+            src="./images/image-computer.png"
+            alt="Illustration of a desktop"
+            class="snippet__img"
+          />
+
+          <div class="snippet__details">
+            <div class="snippet__detail">
+              <h3 class="snippet__detail-title">Quick Search</h3>
+              <p class="snippet__detail-description">
+                Easily search your snippets by content, category, web address,
+                application, and more.
+              </p>
+            </div>
+
+            <div class="snippet__detail">
+              <h3 class="snippet__detail-title">iCloud Sync</h3>
+              <p class="snippet__detail-description">
+                Instantly saves and syncs snippets across all your devices.
+              </p>
+            </div>
+
+            <div class="snippet__detail">
+              <h3 class="snippet__detail-title">Complete History</h3>
+              <p class="snippet__detail-description">
+                Retrieve any snippets from the first moment you started using
+                the app.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="clipboard" aria-labelledby="title">
+        <h2 class="clipboard__title" id="title">Access Clipboard anywhere</h2>
+        <p class="clipboard__description">
+          Whether you’re on the go, or at your computer, you can access all your
+          Clipboard snippets in a few simple clicks.
+        </p>
+        <img
+          src="./images/image-devices.png"
+          alt="Illustration of mobile and tablet previewing clipboard access"
+          class="clipboard__img"
+        />
+      </section>
+
+      <section class="workflow" aria-labelledby="title">
+        <h2 class="workflow__title" id="title">Supercharge your workflow</h2>
+        <p class="workflow__description">
+          We’ve got the tools to boost your productivity.
+        </p>
+
+        <div class="workflow__content">
+          <div class="workflow__content-blacklist">
+            <img
+              src="./images/icon-blacklist.svg"
+              alt="Blaclist icon"
+              class="workflow__content-logo"
+            />
+            <h3 class="workflow__content-title">Create blacklists</h3>
+            <p class="workflow__content-description">
+              Ensure sensitive information never makes its way to your clipboard
+              by excluding certain sources.
+            </p>
+          </div>
+
+          <div class="workflow__content-snippet">
+            <img
+              src="./images/icon-text.svg"
+              alt="Blaclist icon"
+              class="workflow__content-logo"
+            />
+            <h3 class="workflow__content-title">Plain text snippets</h3>
+            <p class="workflow__content-description">
+              Remove unwanted formatting from copied text for a consistent look.
+            </p>
+          </div>
+
+          <div class="workflow__content-preview">
+            <img
+              src="./images/icon-preview.svg"
+              alt="Blaclist icon"
+              class="workflow__content-logo"
+            />
+            <h3 class="workflow__content-title">Sneak preview</h3>
+            <p class="workflow__content-description">
+              Quick preview of all snippets on your Clipboard for easy access.
+            </p>
+          </div>
+        </div>
+
+        <div class="workflow__brand-logos">
+          <img src="./images/logo-google.png" alt="google logo" class="logo" />
+          <img src="./images/logo-ibm.png" alt="IBM logo" class="logo" />
+          <img
+            src="./images/logo-microsoft.png"
+            alt="MicrosoftLogo"
+            class="logo"
+          />
+          <img
+            src="./images/logo-hp.png"
+            alt="Hewlette Packard (hp) logo"
+            class="logo"
+          />
+          <img
+            src="./images/logo-vector-graphics.png"
+            alt="Vector graphics logo"
+            class="logo"
+          />
+        </div>
+      </section>
+
+      <section class="clipboard-availability">
+        <h2 class="clipboard-availability__title">
+          Clipboard for iOS and Mac OS
+        </h2>
+        <p class="clipboard-availability__description">
+          Available for free on the App Store. Download for Mac or iOS, sync
+          with iCloud and you’re ready to start adding to your clipboard.
+        </p>
+
+        <div class="clipboard-availability__btn-group">
+          <button
+            type="button"
+            class="clipboard-availability__btn clipboard-availability__btn--ios"
+          >
+            Download for iOS
+          </button>
+          <button
+            type="button"
+            class="clipboard-availability__btn clipboard-availability__btn--mac"
+          >
+            Download for Mac
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <img src="./images/logo.svg" alt="Clipboard logo" class="footer__logo" />
+      <div class="footer__links-container">
+        <div class="footer__links">
+          <a href="#" class="footer__link">FAQs</a>
+          <a href="#" class="footer__link">Contact Us</a>
+      </div>
+      <div class="footer__links">
+        <a href="#" class="footer__link">Privacy Policy</a>
+        <a href="#" class="footer__link">Press Kit</a>
+      </div>
+      <div class="footer__links">
+        <a href="#" class="footer__link">Install Guide</a>
+      </div>
+      </div>
+      <div class="footer__logos-container">
+        <img src="./images/icon-facebook.svg" alt="Faceboof logo">
+        <img src="./images/icon-twitter.svg" alt="Twitter Logo">
+        <img src="./images/icon-instagram.svg" alt="Instagram logo">
+      </div>
+    </footer>
+ 
+  </body>
+</html>
